@@ -1,1 +1,1 @@
-Introduction to magic
+[Introduction to magic](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magic)
