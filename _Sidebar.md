@@ -1,13 +1,13 @@
-Magic
+**Magic**
 
 -[Introduction to Magic](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magic)
 
 -[Legendary Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Legendary-Items#legendary-items)
 
-Battle
+**Battle**
 
 -[Introduction to Technology](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Battle)
 
-Technology
+**Technology**
 
 -[Introduction to Battle](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Technology)
