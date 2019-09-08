@@ -1,13 +1,10 @@
 # Introduction to Technology
-When I say technology, I mean that in two contexts. New technology and Old technology.
+The point of this section is to probably reduce your potential workload ingame or even give you more fun mechanics to play with.
 
-## Old Technology
-Old technology is something that already exists/existed and is not in the game. These include:
-1. Torch Levers
-2. Cardboard paper
-3. Cardboard boxes
+## Included Items
+This is basically a list of all the items you could craft in the game currently:
+1. Torch Levers: Basically what it says, torches as levers.
+2. Cardboard paper: The core ingredient to making cardboard boxes
+3. Cardboard boxes: Like a shulker box but smaller. Its used to transport items, has 10 inventory slots and all items don't fall out
 
 ![Huh, no image](https://github.com/Stereowalker/C.O.M.B.A.T./blob/master/cardboard%20box.png)
-
-## New Technology
-New technology is something that mas never existed before. They're more like inventions. These include:
