@@ -1,0 +1,1 @@
+- Any players magic capacity and strength depends on the players experience level. For example, you'd measure your magic capacitywith the following formula 1000+(xpL*100) where xp is your experience level. Note that if you use the enchanting table, your magic capacity reduces
