@@ -21,6 +21,12 @@ Spells have different categories as well as ranks. There are 10 categories of sp
 These containers of knowledge are essential for every witch / wizard and one shouldn't be seen without one. These books are crafted by surrounding a book with tridox and they store the spells that you've collected throughout your journey.
 Although wands also store spells, they are disposable and can be replaced, whereas this book is not and losing one is basically the same as throwing that perfect enchanted diamond sword into a pit of lava. These books are one of a kind and should be treated with the best care
 
+# Mana
+It's basically energy that allows you to manifest various spells in your world. A mage can contain a specific amount of mana which can be calculated by adding 1000 to the amount of experience levels you have multiplied by 100. So basically, if you have 19 experience levels, your total mana capacity will be 2900. A mage will recover 1 mana for every 20 ticks in the game and the amount of mana multiplies by 5 whenever said mage is full.
+
+## Affinities
+As you are aware of the 11 types of spells in your game, you should also be aware that you can only cast 5 out of that 11. Each type of spell is divided into a sub-category. Elemental Spells (Fire, Water, Earth, Wind, Lightning), Utility Spells (Restoration and Conjuration) and Special Spells (Space, Mind, Nature, Enhancement). A mage can only use 3 Elemental type spells, 1 Utility type spell and 1 Special type spell. The selection of a mage's affinity is randomized at birth and it can only be re-rendomized on rebirth (You basically have to die and respawn)
+
 ## Mana Pills
 Your aware that you have mana right? Well if you ever find yourself in a pinch, you can use these pills to quickly restore a small amount of your mana, around 50 points if I'm correct. As for the crafting recipe, you'll simply need one tridox to make 5 pills. PS these pills have various side effects. They don't show up all the time, but I haven't used them to find out what they are, so your pretty much on your own when using these
 
