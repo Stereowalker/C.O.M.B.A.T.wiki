@@ -7,4 +7,4 @@ This mod is aimed at adding more content to Minecraft. It expands your horizon i
 3. [Battle](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Battle): Oh, i believe this is my favorite part. Here you'll add various weapons. Spears, daggers you name it, seriously name it. You'll finally get the variety you deserve.
 4. ???: Don't think that will be all, if you thought so, I've only scratched the surface. Since this is more of a personal mod, I added a new place to conquer, since i'm obviously tired of just the overworld, nether or even the end, i added...
 
-Use the sidebar to explore the mods content and I hope you have lots of fun, And if you have any suggestions, be sure to put them in the issues page and be sure to label it a suggestion ->
+Use the sidebar to explore the mods content and I hope you have lots of fun, And if you have any suggestions, be sure to put them in the issues page and label it as a suggestion ->
