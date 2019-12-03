@@ -8,3 +8,4 @@ This mod is aimed at adding more content to Minecraft. It expands your horizon i
 4. ???: Don't think that will be all, if you thought so, I've only scratched the surface. Since this is more of a personal mod, I added a new place to conquer, since i'm obviously tired of just the overworld, nether or even the end, i added...
 
 Use the sidebar to explore the mods content and I hope you have lots of fun, And if you have any suggestions, be sure to put them in the issues page and label it as a suggestion ->
+Please note that this wiki might contain content that will probably be added in an update
