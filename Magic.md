@@ -30,9 +30,6 @@ It's basically energy that allows you to manifest various spells in your world. 
 ## Affinities
 As you are aware of the 11 types of spells in your game, you should also be aware that you can only cast 5 out of that 11. Each type of spell is divided into a sub-category. Elemental Spells (Fire, Water, Earth, Wind, Lightning), Utility Spells (Restoration and Conjuration) and Special Spells (Space, Mind, Nature, Enhancement). A mage can only use 3 Elemental type spells, 1 Utility type spell and 1 Special type spell. The selection of a mage's affinity is randomized at birth and it can only be re-rendomized on rebirth (You basically have to die and respawn). This feature can be disabled
 
-## Mana Pills
-Your aware that you have mana right? Well if you ever find yourself in a pinch, you can use these pills to quickly restore a small amount of your mana, around 50 points if I'm correct. As for the crafting recipe, you'll simply need one tridox to make 5 pills. PS these pills have various side effects. They don't show up all the time, but I haven't used them to find out what they are, so your pretty much on your own when using these
-
 ## The Nan
 Sure the name sounds weird, but there's a reason why many wizards call this place an oasis. Normally, anybody would regenerate 1 point of mana every second, but here, you gain 10 points of mana instead.
 
