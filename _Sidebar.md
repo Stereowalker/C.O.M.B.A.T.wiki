@@ -4,6 +4,8 @@
 
 -[Legendary Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Legendary-Items#legendary-items)
 
+-[Magical Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magical-Items)
+
 **Battle**
 
 -[Introduction to Battle](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Battle)
