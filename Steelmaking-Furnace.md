@@ -3,4 +3,4 @@ The Steelmaking furnace is a furnace that is designed to process Iron Ore into S
 * Coal
 * Limestone
 
-Limestone is obtained in warm and lukewarm ocean boomed between y level 30 and 40
+Limestone can be obtained in warm and lukewarm ocean boomed between y-levels 20 and 40
