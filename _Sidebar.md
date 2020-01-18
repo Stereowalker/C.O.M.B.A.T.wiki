@@ -14,4 +14,4 @@
 
 -[Introduction to Technology](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Technology)
 
--[Steel](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Steelmaking-furnace)
+-[Steel](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Steel)
