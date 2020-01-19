@@ -1,0 +1,5 @@
+# Reports of Magical Creatures
+If magic exists, then there should obviously be magical creatures around. I'll go in the order of my findings and try to list out every creature I've encountered 
+
+## Vampires
+These noble like creatures seem to only appear in forests. They have superhuman speeds and hit hard. They also appear to regenerate faster than I can count. From observation, I've noticed a few of the species disintegrate under the light of the sun, so I can thus conclude that they are undead. It seems pretty easy to obtain the power of these mysterious creatures, all one needs is a knife and a bottle. I'm not sure which goes in which hand, but I am sure that by this method one can obtain Vampires Blood which one can choose to drink and become a permanent immortal or it can be diluted with an awkward potion to reduce the time to a mere 3 minutes, after which normal brew activities can be carried out. My conclusion, more research needs to be carried out. 
