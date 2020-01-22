@@ -14,7 +14,7 @@ A ring, especially a magical one is a magical item that gives the player various
 These rings give a mage access to certain elemental magic and also provide buffs based on the element
 
 #### Aeromancer Ring
-Allows the mage to use wind based magic.   
+Allows the mage to use wind based magic and lets the mage fall like a leaf    
 ![Aeromancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/aeromancer_ring.png)
 
 #### Electromancer Ring
@@ -33,11 +33,15 @@ Allows the mage to use fire based magic and gives the mage resistance to fire
 Allows the mage to use earth based magic and gives the mage excellent mining speed   
 ![Terramancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/terramancer_ring.png)
 
-### Mana Pills
+## Necronomicon
+This spell book is naturally bound to the user such that it proceeds to kill any mage that it doesn't confirm as its owner. It can store up to 20 spells and when dropped, it will return to its owner immediately   
+![Necronomicon Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/necronomicon.png)
+
+## Mana Pills
 If you ever find yourself in a pinch, you can use these pills to quickly restore a small amount of your mana, around 50 points if I'm correct. As for the crafting recipe, you'll simply need one tridox to make 5 pills. P.S. these pills have various side effects. They don't show up all the time, but I haven't used them to find out what they are, so your pretty much on your own when using these
 
-### Elemental Compass
+## Elemental Compass
 This device is designed to show you the types of elemental magic a mage uses. When held, the three sections of this magical tool will begin to emit a certain color. Red for Fire Based Magic, Light Blue for Water Based Magic, Blue for Lightning Based Magic, Green for Earth Based Magic and Light Gray For Wind Based Magic
 
-### Life Orb
+## Life Orb
 This orb can be used to show a mages life magic, if it glows Yellow, then the mage can use Restoration Magic and if it glows Purple, it signifies that the mage is a Conjuration user
