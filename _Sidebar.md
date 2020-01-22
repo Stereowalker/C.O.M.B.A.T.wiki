@@ -2,11 +2,11 @@
 
 * [Introduction to Magic](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magic)
 
-* [Legendary Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Legendary-Items#legendary-items)
-
 * [Magical Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magical-Items)
 
 * [Magical Creatures](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Magical-Creatures)
+
+* [Legendary Items](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Legendary-Items#legendary-items)
 
 **Battle**
 
