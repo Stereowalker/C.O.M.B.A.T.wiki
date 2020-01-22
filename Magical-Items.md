@@ -34,7 +34,10 @@ Allows the mage to use earth based magic and gives the mage excellent mining spe
 ![Terramancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/terramancer_ring.png)
 
 ## Necronomicon
-This spell book is naturally bound to the user such that it proceeds to kill any mage that it doesn't confirm as its owner. It can store up to 20 spells and when dropped, it will return to its owner immediately   
+An advanced grimoire, it has 20 pages and is a mages best friend. These books have been magically modified to have an owner. Naturally, you can't ever lose these books as whenever you drop them into the world, they almost immediately return to their owner, and on the off chance anyone else comes into possession of this book, it will place a curse on the thief. There are two important things to note, 
+1. When you die, the book returns to you on respawn if it is still intact and 
+2. If left on the ground for two minutes and half, it will forget it's owner and wipe its index so that it's owner's secrets will never be left into enemy hands. 
+ 
 ![Necronomicon Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/necronomicon.png)
 
 ## Mana Pills
