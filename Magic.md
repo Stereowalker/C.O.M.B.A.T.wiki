@@ -21,14 +21,15 @@ Spells have different categories as well as ranks. There are 11 categories of sp
 These containers of knowledge are essential for every witch / wizard and one shouldn't be seen without one. These books are crafted by surrounding a book with tridox and they store the spells that you've collected throughout your journey.
 Although wands also store spells, they are disposable and can be replaced, whereas this book is not and losing one is basically the same as throwing that perfect enchanted diamond sword into a pit of lava. These books are one of a kind and should be treated with the best care
 
-## Necronomicons
-An advanced grimoire, it has 20 pages and is a mages best friend. These books have been magically modified to have an owner. Naturally, you can't ever lose these books as whenever you drop them into the world, they almost immediately return to their owner, and on the off chance anyone else comes into possession of this book, it will place a cure on the thief. There are two important things to note, 1) When you die, the book returns to you on respawn if it is still intact and 2) if left on the ground for two minutes and half, it will forget it's owner and wipe its index so that it's owner's secrets will never be left into enemy hands. How to obtain this item is still currently a mystery but I'm sure the truth will come to light 
-
 # Mana
 It's basically energy that allows you to manifest various spells in your world. A mage can contain a specific amount of mana which can be calculated by adding 1000 to the amount of experience levels you have multiplied by 100. So basically, if you have 19 experience levels, your total mana capacity will be 2900. A mage will recover 1 mana for every 20 ticks in the game and the amount of mana multiplies by 5 whenever said mages hunger bar is full. You can tell how much mana you have by looking at a bar above the health bar
 
 ## Affinities
-As you are aware of the 11 types of spells in your game, you should also be aware that you can only cast 5 out of that 11. Each type of spell is divided into a sub-category. Elemental Spells (Fire, Water, Earth, Wind, Lightning), Utility Spells (Restoration and Conjuration) and Special Spells (Space, Mind, Nature, Enhancement). A mage can only use 3 Elemental type spells, 1 Utility type spell and 1 Special type spell. The selection of a mage's affinity is randomized at birth and it can only be re-rendomized on rebirth (You basically have to die and respawn). This feature can be disabled
+As you are aware of the 11 types of spells in your game, you should also be aware that you can only cast 5 out of that 11. Each type of spell is divided into a sub-category. Elemental Spells (Fire, Water, Earth, Wind, Lightning), Utility Spells (Restoration and Conjuration) and Special Spells (Space, Mind, Nature, Enhancement). A mage can only use 3 Elemental type spells, 1 Utility type spell and 1 Special type spell. The selection of a mage's affinity is randomized at birth and it can only be re-rendomized on rebirth (You basically have to die and respawn). A mage can confirm their Special Affinity by looking at their mana bar. 
+* Light Green - Nature Magic
+* Dark Blue - Space Magic
+* Light Purple - Mind Magic
+* Cyan - Enhancement Magic
 
 ## The Nan
 Sure the name sounds weird, but there's a reason why many wizards call this place an oasis. Normally, anybody would regenerate 1 point of mana every second, but here, you gain 10 points of mana instead.
