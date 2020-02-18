@@ -1,0 +1,11 @@
+# Thirst and Temperature
+If you're here, then I'm sure you've either (1) Succumb to thirst or the elements or (2) saw that this mod had a wiki and just happened to stroll in here. Either way, it seems like you left the advanced survival options on and you're here to learn, so onward with the lesson
+
+## Thirst
+This is a pretty normal mechanic of you live in real life. You should realize that you can't live on food alone. As you have already noticed, there are drops 💧 of water on your screen. This indicates the amount of water currently in your system. In order to survive, you'll need to drink water. You can get the water you'll need from a water source block or a bottle of water. Drinking a potion will also suffice. In order to drink from a source block, you need to crouch and right click on the water.
+
+### Clean Water
+Although you can drink water from lakes, it's not necessarily clean, except potions, if you want to avoid the thirst effect, you should consider putting your water in a furnace. Be careful as putting your potions in a furnace will render them useless
+
+## Temperature 
+If you're wondering what those numbers at the top of your screen were, they indicate your current temperature. Your temperature will play an important role in how you approach survival, so take care that you don't burn yourself because this is for advanced survivalists, if you have cold feet you can turn back now. If your still here, then it should be obvious to you that you need to keep your temperature from falling below the extremes in order to survive in this cruel world. Although you can raise this extreme temperature with potions, you should also realize that staying near light emitting blocks will slightly raise your body temperature and staying near fire will likely raise it a whole lot more while lava will certainly almost kill you, likewise ice will also drop your temperature. Also wearing armor of any kind will have a similar effect while wearing wool clothing will raise your body temperature by a whole lot which is why it is advisable to use them in cold regions
