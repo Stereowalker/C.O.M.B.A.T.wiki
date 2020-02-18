@@ -26,4 +26,4 @@
 
 * [Leveling](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Leveling)
 
-* [Advanced Survival](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/AdvancedSurvival)
+* [Advanced Survival](https://github.com/Stereowalker/C.O.M.B.A.T./wiki/Advanced Survival)
