@@ -21,3 +21,9 @@ An odd weapon if I were to say so myself, but it can summon bats that love to lo
 
 ## Mjolnir
 The hammer that Thor uses. When you attack with this, it will always summon a Bolt of lightning at your target, and when you right click, it will summon a bolt of lightning at what you're looking at
+
+## Moon Boots
+Designed by a man who wanted to go to the moon but couldn't, these boots will change the way gravity acts on the user to one similar to that on the moon, and it provides an unbelievable amount of armor
+
+# NOTE
+All legendary gear need to be activated before they can be used. To activate it, you need to press the "Y" key, and when you do it would start to drain mana until you turn it off. Also, you can't keep more than one legendary gear because the amount of power will make you to slowly wither
