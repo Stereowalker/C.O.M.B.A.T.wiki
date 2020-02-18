@@ -1,14 +1,23 @@
-# Legendary Items
-Legendary items are tools and weapons that are meant to revolutionize the minecraft universe. Left in the wrong hands, they can be used to wreak havoc. Before you go about collecting these items, you should note that a mere player can't hold two of these legendary items at the same time. The power that these items contain would be enough to cause you to wither away. None of these items can be crafted. Also note that mana is a critical component for these items to work
+# Legendary Gear
+Ah, so you finally did it, you beat your first boss, or maybe it was your two hundred and forty seventh, anyway, you have that funny looking item with the purple coloured text in your hands and for some reason you don't know what it does, firstly you need to turn it on with "Y" or whatever you changed it to. When it's activated you'll notice that it starts to glow quite similarly to that of an enchanted item. Also you can see quite visibly that your mana is reducing, that's because you're feeding it mana for it to work. It should already be quite apparent to you that since a boss dropped this item and it is grouped as legendary gear, it should do something world breaking right
 
-### Arch
-The main weapon of the big bad Robin. When I say this weapon is overpowered, it's no joke. Each arrow has 4 abilities,
-* To make entities or blocks spontaneously explode.
-* To make entities or blocks spontaneously ignite
-* To freeze water or paralyze entities
-* And to teleport you to the arrows location
+## Arch
+The main weapon of a certain boss in a far away land. This gear is said to have destroyed entire civilizations. It acts like a bow and it can either set flames to its targets including blocks, explode its targets, freeze its targets or teleports it's user to the target. (explains how to change settings). 
 
-Both bow and gem can be gotten from the boss upon death. In order to make the bow work, you'll need to have the gem in your inventory. The arrow fired depends on the first gem found in your inventory. Don't worry about losing your gems. Firing arrows won't deplete your gems
+## Desert Dragon
+This one is quite a peculiar one because it fires bullets at incomprehensible speeds. It can also be used as a sword, but it really shines as the rail gun it is
 
-### Desert Dragon
-This weapon has since ancient times aided players in their various conquests. This powerful asset has the ability to take out enemies with a single shot or swing. It triumphs all weapons whether close range or long range. It can be easily swung like a sword and when angled and it fires iron nuggets at speeds inconceivable to man. This legendary beast can be got simply by fishing, but don't think luck will help you out here (you can still improve your chances with luck) because this beast has a 1 in 1000 chance of being obtained when compared to other treasure, so you should probably obtain 100 luck of the sea enchanted fishing rods if you really desire this weapon
+## Frostbite Sword 
+This also drops from an ominous boss. This one is capable of freezing an opponent to the point of death, so it should not be trifled with. This monster is also capable of instantaneously turning surrounding water to ice, so be careful where you play with this thing 
+
+## God Wand
+This apparently was the other debugging stick that god used, as shown by the fact that it can cast god tier spells and the actual cost of these spells is irrelevant before this wand. 
+
+## Mana Cutter
+If your looking to deal one hit blows, then look no further than this bad boy. It can deal cuts that rival the sharpest lozyne sword you can find in the market
+
+## Wrath
+An odd weapon if I were to say so myself, but it can summon bats that love to look for prey. If you hold it in your off hand, it will summon an elite skeleton guard
+
+## Mjolnir
+The hammer that Thor uses. When you attack with this, it will always summon a Bolt of lightning at your target, and when you right click, it will summon a bolt of lightning at what you're looking at
