@@ -1,44 +1,49 @@
 **Magical items are items that contain or enhance magic. Although some of them are meant to be found, majority of them are created via the arcane workbench**
 
 # Arcane Workbench
-It is a block which is responsible for making magical items. In order to successfully convert an item into a magical one, a mage must have tridox, the ingredients for the conversion, experience  and the item to be converted.
+It is a block which is responsible for making magical items. In order to successfully convert an item into a magical one, a mage must have tridox, the ingredients for the conversion, and the item to be converted. The item to be converted should be placed in the center slot, the ingredients can be placed in the top, bottom, or right slots and the tridox required for the conversion is placed in the left slot     
+![Arcane Workbench](https://i.imgur.com/01rI1Tcb.png)
 
 ## Research Scroll 
 A product of genius, written in this scroll is a spell that calls upon the knowledge of the world to be inscribed in it. With a 25% chance of success (the remaining 75 include you being blown up) you can dodge the hurdle of having to hunt the monsters of the night.   
-![Research Scroll Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/research_scroll.png)
+`The item to be converted is a scroll, anyone will do but I'll advice against using one with a spell in it unless you want to overwrite the spell. The ingredients are 10 ink sacks and one feather and the amount of tridox needed is 10`
 
 ## Rings
 A ring, especially a magical one is a magical item that gives the player various effects which include giving the player buffs or even augmenting affinities. A ring is meant to be put in the first slot of a players inventory for it to take effect.
 
 ### Affinity Rings
-These rings give a mage access to certain elemental magic and also provide buffs based on the element
+These rings give a mage access to certain elemental magic and also provide buffs based on the element.
 
 #### Aeromancer Ring
 Allows the mage to use wind based magic and lets the mage fall like a leaf    
-![Aeromancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/aeromancer_ring.png)
+`The item to be converted is a golden ring. The ingredients are 10 phantom membranes and 10 nether wart and the amount of tridox needed is 16`
 
 #### Electromancer Ring
-Allows the mage to use lightning based magic and gives the mage a resistance to electricity   
-![Electromancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/electromancer_ring.png)
+Allows the mage to use lightning based magic and gives the mage a resistance to electricity    
+**Crafting:**   
+    The item to be converted is a golden ring. The ingredients are 10 copper ingots and 10 nether wart and the amount of tridox needed is 16
 
 #### Hydromancer Ring
-Allows the mage to use water based magic and allows the mage to breathe and move faster underwater   
-![Hydromancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/hydromancer_ring.png)
+Allows the mage to use water based magic and allows the mage to breathe and move faster underwater    
+**Crafting:**   
+    The item to be converted is a golden ring. The ingredients are 10 nautilus shells and 10 nether wart and the amount of tridox needed is 16
 
 #### Pyromancer Ring
-Allows the mage to use fire based magic and gives the mage resistance to fire   
-![Pyromancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/pyromancer_ring.png)
+Allows the mage to use fire based magic and gives the mage resistance to fire    
+**Crafting:**   
+    The item to be converted is a golden ring. The ingredients are 10 blaze powder and 10 nether wart and the amount of tridox needed is 16
 
 #### Terramancer Ring
-Allows the mage to use earth based magic and gives the mage excellent mining speed   
-![Terramancer Ring Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/terramancer_ring.png)
+Allows the mage to use earth based magic and gives the mage excellent mining speed    
+**Crafting:**   
+    The item to be converted is a golden ring. The ingredients are 10 emeralds and 10 nether wart and the amount of tridox needed is 16
 
 ## Necronomicon
 An advanced grimoire, it has 20 pages and is a mages best friend. These books have been magically modified to have an owner. Naturally, you can't ever lose these books as whenever you drop them into the world, they almost immediately return to their owner, and on the off chance anyone else comes into possession of this book, it will place a curse on the thief. There are two important things to note, 
 1. When you die, the book returns to you on respawn if it is still intact and 
-2. If left on the ground for two minutes and half, it will forget it's owner and wipe its index so that it's owner's secrets will never be left into enemy hands. 
- 
-![Necronomicon Recipe](https://raw.githubusercontent.com/Stereowalker/C.O.M.B.A.T./master/Arcane%20Workbench%20Recipes/necronomicon.png)
+2. If left on the ground for two minutes and half, it will forget it's owner and wipe its index so that it's owner's secrets will never be left into enemy hands.    
+**Crafting:**   
+    The item to be converted is a grimoire. The ingredients are 5 diamonds, 10 paper and 1 soul gem and the amount of tridox needed is 64
 
 ## Mana Pills
 If you ever find yourself in a pinch, you can use these pills to quickly restore a small amount of your mana, around 50 points if I'm correct. As for the crafting recipe, you'll simply need one tridox to make 5 pills. P.S. these pills have various side effects. They don't show up all the time, but I haven't used them to find out what they are, so your pretty much on your own when using these
@@ -48,3 +53,21 @@ This device is designed to show you the types of elemental magic a mage uses. Wh
 
 ## Life Orb
 This orb can be used to show a mages life magic, if it glows Yellow, then the mage can use Restoration Magic and if it glows Purple, it signifies that the mage is a Conjuration user
+
+## Soul Gems
+This is a gem that traps souls on theeir way to the afterlife. In order to obtain one, you'll have to kill an undead. Undead drop enpty soul gems and if you have an empty soul gem when you kill any living thing, their souls will be trapped in the gem
+
+## Magic Stones
+A nessary ingredient when upgrading wands. They act like bonding agents when fusing a meduim to a wand to raise their ranks   
+`The item to be converted is an emerald. The ingredient is 64 soul gems and the amount of tridox needed is 5`
+
+## Raising Wand Ranks
+In order to raise the rank of a wand, you'll have to convert it to its advanced version   
+**Basic -> Novice**   
+    The ingredients are 10 lapis lazuli and 8 magic stones and the amount of tridox needed is 10   
+**Novice -> Apprentice**   
+    The ingredients are 10 quartz and 16 magic stones and the amount of tridox needed is 10   
+**Apprentice -> Advanced**   
+    The ingredients are 10 pyranite and 32 magic stones and the amount of tridox needed is 10   
+**Advanced -> Master**   
+    The ingredients are 10 dragon breath and 64 magic stones and the amount of tridox needed is 10
