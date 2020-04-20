@@ -48,32 +48,32 @@ An advanced grimoire, it has 20 pages and is a mages best friend. These books ha
 ## Mana Pills
 If you ever find yourself in a pinch, you can use these pills to quickly restore a small amount of your mana, around 50 points if I'm correct. As for the crafting recipe, you'll simply need one tridox to craft 5 pills. P.S. these pills have various side effects. They don't show up all the time, but I haven't used them to find out what they are, so your pretty much on your own when using these
 
-## Elemental Compass
-This device is designed to show you the types of elemental magic a mage uses. When held, the three sections of this magical tool will begin to emit a certain color. Red for Fire Based Magic, Light Blue for Water-Based Magic, Blue for Lightning Based Magic, Green for Earth-Based Magic and Light Gray For Wind Based Magic
-
-## Life Orb
-This orb can be used to show a mage's life magic. If it glows Yellow, then the mage can use Restoration Magic and if it glows Purple, it signifies that the mage is a Conjuration user
+## Magic Orb
+This device is designed to show you the other types of elemental magic a mage uses. When held, two sections of this magical tool will begin to emit a certain color. Red for Fire Based Magic, Light Blue for Water-Based Magic, Blue for Lightning Based Magic, Green for Earth-Based Magic and Light Gray For Wind Based Magic
 
 ## Soul Gems
 This is a gem that traps souls on their way to the afterlife. In order to obtain one, you'll have to kill a living mob with a weapon enchanted with "Soul Sealing" if you have an empty soul gem in your inventory. Undead rarely drop empty soul gems, but if you have the enchantment "Container Extraction" they will always drop
 
-## Magic Stones
-A necessary ingredient when upgrading wands. They act like bonding agents when fusing a medium to a wand to raise their ranks   
+## Purple Magic Stones
+A necessary ingredient when repairing wands. They are used to replenish the magic lost in a wand and also repair its material    
 `The item to be converted is an emerald or a ruby. The ingredient is 32 soul gems but if you are using rubies 16 and the amount of tridox needed is 5`
+
+## Red Magic Stones
+A necessary ingredient when upgrading wands. They act like bonding agents when fusing a medium to a wand to raise their ranks. They can be found in underground rooms when mining
 
 ## Raising Wand Ranks
 In order to raise the rank of a wand, you'll have to convert it to its advanced version   
 **Basic -> Novice**   
-    The ingredients are 10 lapis lazuli and 8 magic stones and the amount of tridox needed is 10   
+    The ingredients are 10 lapis lazuli and 8 red magic stones and the amount of tridox needed is 10   
 **Novice -> Apprentice**   
-    The ingredients are 10 quartz and 16 magic stones and the amount of tridox needed is 10   
+    The ingredients are 10 quartz and 16 red magic stones and the amount of tridox needed is 10   
 **Apprentice -> Advanced**   
-    The ingredients are 10 pyranite and 32 magic stones and the amount of tridox needed is 10   
+    The ingredients are 10 pyranite and 32 red magic stones and the amount of tridox needed is 10   
 **Advanced -> Master**   
-    The ingredients are 10 dragon breath and 64 magic stones and the amount of tridox needed is 10
+    The ingredients are 10 dragon breath and 64 red magic stones and the amount of tridox needed is 10
 
 ## Repairing Wands
-This is very necessary information for your everyday mage. Wands cannot be repaired in the anvil due to the properties of these devices. These repairs must be done in the arcane workbench and it is quite easy too. In order to repair a wand, you will need magic stones. The amount required will depend on the rank of wand you have. Basic > 1, Novice > 2, Apprentice > 3, Advanced > 4, Master > 5. Just put the wand in the center of the arcane workbench and the magic stones in any other slot and they will repair any damage done to your wand
+This is very necessary information for your everyday mage. Wands cannot be repaired in the anvil due to the properties of these devices. These repairs must be done in the arcane workbench and it is quite easy too. In order to repair a wand, you will need purple magic stones. The amount required will depend on the rank of wand you have. Basic > 1, Novice > 2, Apprentice > 3, Advanced > 4, Master > 5. Just put the wand in the center of the arcane workbench and the magic stones in any other slot and they will repair any damage done to your wand
 
 ## Reconfiguration Soup
 A very effective soup if I must say. When eaten, this soup resets every affinity you possess. Although if you don't pick an elemental affinity again, you won't be able to use elemental spells. This soup can be crafted with a wither rose and a ghast tear
