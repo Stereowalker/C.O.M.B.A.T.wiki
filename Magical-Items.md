@@ -59,7 +59,8 @@ A necessary ingredient when repairing wands. They are used to replenish the magi
 `The item to be converted is an emerald or a ruby. The ingredient is 32 soul gems but if you are using rubies 16 and the amount of tridox needed is 5`
 
 ## Red Magic Stones
-A necessary ingredient when upgrading wands. They act like bonding agents when fusing a medium to a wand to raise their ranks. They can be found in underground rooms when mining
+A necessary ingredient when upgrading wands. They act like bonding agents when fusing a medium to a wand to raise their ranks. They can be found in underground rooms when mining     
+![Magic Stone Deposit](https://i.imgur.com/LLV7Buk.png)
 
 ## Raising Wand Ranks
 In order to raise the rank of a wand, you'll have to convert it to its advanced version   
